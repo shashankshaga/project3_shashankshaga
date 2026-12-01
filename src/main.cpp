@@ -4,6 +4,7 @@
 
 using namespace std;
 
+// dont touch
 int main() {
     // initialize your main project object
     CampusCompass compass;
